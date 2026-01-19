@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Demon Slayer</title>
+<link rel="stylesheet" href="css/style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+  <h1 class="logo">Demon<span>Slayer</span></h1>
+  <div class="menu" onclick="toggleMenu()">☰</div>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="genres.html">Genres</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2>Become a Demon Slayer</h2>
+    <p>Fight demons. Protect humanity. Master breathing styles.</p>
+    <button onclick="scrollDown()">Explore</button>
+  </div>
+</section>
+
+<h2 class="title">Main Characters</h2>
+<section class="cards">
+  <div class="card"><img src="images/tanjiro.jpg"><p>Tanjiro</p></div>
+  <div class="card"><img src="images/nezuko.jpg"><p>Nezuko</p></div>
+  <div class="card"><img src="images/rengoku.jpg"><p>Rengoku</p></div>
+  <div class="card"><img src="images/zenitsu.jpg"><p>Zenitsu</p></div>
+</section>
+
+<section class="login">
+  <h2>Login</h2>
+  <input type="email" placeholder="Email">
+  <input type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
